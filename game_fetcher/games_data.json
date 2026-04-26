@@ -1,0 +1,92 @@
+{
+  "count": 5,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 3498,
+      "name": "Grand Theft Auto V",
+      "released": "2013-09-17",
+      "rating": 4.47,
+      "ratings_count": 12345,
+      "playtime": 70,
+      "platforms": [
+        {"platform": {"name": "PC"}},
+        {"platform": {"name": "PlayStation 5"}},
+        {"platform": {"name": "Xbox Series"}}
+      ],
+      "genres": [
+        {"name": "Action"},
+        {"name": "Adventure"}
+      ]
+    },
+    {
+      "id": 1176,
+      "name": "Red Dead Redemption 2",
+      "released": "2018-10-26",
+      "rating": 4.55,
+      "ratings_count": 9876,
+      "playtime": 50,
+      "platforms": [
+        {"platform": {"name": "PC"}},
+        {"platform": {"name": "PlayStation 4"}},
+        {"platform": {"name": "Xbox One"}}
+      ],
+      "genres": [
+        {"name": "Action"},
+        {"name": "Adventure"}
+      ]
+    },
+    {
+      "id": 3328,
+      "name": "The Witcher 3: Wild Hunt",
+      "released": "2015-05-18",
+      "rating": 4.66,
+      "ratings_count": 8765,
+      "playtime": 55,
+      "platforms": [
+        {"platform": {"name": "PC"}},
+        {"platform": {"name": "PlayStation 4"}},
+        {"platform": {"name": "Xbox One"}}
+      ],
+      "genres": [
+        {"name": "RPG"},
+        {"name": "Action"}
+      ]
+    },
+    {
+      "id": 5679,
+      "name": "Cyberpunk 2077",
+      "released": "2020-12-10",
+      "rating": 4.1,
+      "ratings_count": 7654,
+      "playtime": 45,
+      "platforms": [
+        {"platform": {"name": "PC"}},
+        {"platform": {"name": "PlayStation 5"}},
+        {"platform": {"name": "Xbox Series"}}
+      ],
+      "genres": [
+        {"name": "RPG"},
+        {"name": "Action"}
+      ]
+    },
+    {
+      "id": 7536,
+      "name": "Elden Ring",
+      "released": "2022-02-25",
+      "rating": 4.59,
+      "ratings_count": 6543,
+      "playtime": 65,
+      "platforms": [
+        {"platform": {"name": "PC"}},
+        {"platform": {"name": "PlayStation 5"}},
+        {"platform": {"name": "Xbox Series"}}
+      ],
+      "genres": [
+        {"name": "Action"},
+        {"name": "RPG"}
+      ]
+    }
+  ]
+}
